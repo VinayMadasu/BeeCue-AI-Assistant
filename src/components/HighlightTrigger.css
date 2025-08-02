@@ -1,0 +1,26 @@
+.highlight-popup {
+    position: fixed;
+    top: 30%;
+    right: 20px;
+    background-color: #facc15;
+    color: #111;
+    padding: 8px 12px;
+    border-radius: 16px;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    animation: fadeIn 0.3s ease;
+    font-weight: 500;
+    z-index: 99999;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateX(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
